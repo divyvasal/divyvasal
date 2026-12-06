@@ -18,7 +18,7 @@ Building fast LLM inference at [Coral Bricks](https://coralbricks.ai). I fix thi
 🟢 [#39240](https://github.com/sgl-project/sglang/pull/39240) Fix Gemma 4 tool calls with mangled arguments  
 🐞 [#44941](https://github.com/sgl-project/sglang/issues/44941) DeepSeek V3.2/V4/V4.1 streaming tool-call parser: pre-existing bugs found while fuzzing  
 🐞 [#42548](https://github.com/sgl-project/sglang/issues/42548) DeepSeek-V4 HiCache: the SWA host pool is too small, so idle prefixes miss the host tier  
-🐞 [#42465](https://github.com/sgl-project/sglang/issues/42465) DeepSeek-V4 + HiCache: TP ranks deadlock under concurrent long prefills  
+✅ [#42465](https://github.com/sgl-project/sglang/issues/42465) DeepSeek-V4 + HiCache: TP ranks deadlock under concurrent long prefills  
 ✅ [#38795](https://github.com/sgl-project/sglang/issues/38795) NVFP4 + adaptive speculative decoding fails CUDA-graph capture  
 ✅ [#32459](https://github.com/sgl-project/sglang/issues/32459) EAGLE speculative decoding silently collapses multi-turn prefix reuse  
 
